@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SBCT</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+        <!-- Uiverse-inspired loader (zanina-yassine) - namespaced -->
+        <div class="uiverse-loader" id="uiverse-loader">
+            <div class="uiverse-inner">
+                <div class="sun" aria-hidden="true"></div>
+                <div class="cloud c1" aria-hidden="true"></div>
+                <div class="cloud c2" aria-hidden="true"></div>
+            </div>
+        </div>
+        <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="Index.html">
+                <img src="img/Sbct-removebg-preview.png" alt="SBCT logo" class="logo">
+                <div>
+                    <span class="brand-name">Shikshit Bano Charitable Trust</span>
+                    <div class="brand-tag">Education • Trees • Community Resilience</div>
+                </div>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you! Whether you want to volunteer, donate, or learn more about our work, reach out using the form below or via our contact details.</p>
+                <form id="contact-form" class="contact-form" novalidate>
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" required>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <p class="form-actions">
+                        <button class="btn primary" type="submit">Send Message</button>
+                        <button class="btn" type="reset">Reset</button>
+                    </p>
+                    <p id="form-status" class="form-status" aria-live="polite"></p>
+                </form>
+                <div class="contact-details" style="margin-top:2rem;">
+                    <h2>Our Address</h2>
+                    <p>Shikshit Bano Charitable Trust<br>
+                    123 Green Lane, Eco City, India<br>
+                    Phone: +91-9876543210<br>
+                    Email: info@sbct.org</p>
+                    <h2>Connect With Us</h2>
+                    <p>
+                        <a href="#" class="btn">Facebook</a>
+                        <a href="#" class="btn">Instagram</a>
+                        <a href="#" class="btn">Twitter</a>
+                    </p>
+                    <h2>Volunteer With Us</h2>
+                    <p>Join our team of passionate volunteers! Help us plant trees, teach children, and support disaster relief. <a href="about.html">Learn more</a> or send us a message above.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> SBCT — All rights reserved.</p>
+            <p>Made with care. <a href="contact.html" target="_blank">Contact</a></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
